@@ -1,18 +1,18 @@
-⏰ Relógio Digital
+# ⏰ Relógio Digital
 
 Projeto de um Relógio Digital desenvolvido com JavaFX.
 
 O programa exibe a hora atual em tempo real.
 
-✨ Funcionalidades
+# ✨ Funcionalidades
 
 Exibição da hora atual em tempo real
 Atualização automática a cada 1 segundo 
 Formato de hora: horas:minutos:segundos
 
-🛠️ Tecnologias utilizadas
+# 🛠️ Tecnologias utilizadas
 Java
 JavaFX
 
-🚀 Como executar
+# 🚀 Como executar
 https://github.com/CarlaPacces/Projeto-Relogio-Digital
