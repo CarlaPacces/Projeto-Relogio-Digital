@@ -15,5 +15,9 @@ Formato de hora: horas:minutos:segundos
 Java
 JavaFX
 
+# 🎯 Objetivo do projeto
+
+Projeto desenvolvido para fins de estudo, uma oportunidade de colocar em prática meus conhecimentos e demonstrar minha evolução na área de tecnologia.
+
 # 🚀 Como executar
 https://github.com/CarlaPacces/Projeto-Relogio-Digital
