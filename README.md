@@ -1,23 +1,23 @@
-# ⏰ Relógio Digital
+# ⏰ Digital Clock
 
-Projeto de um **Relógio Digital** desenvolvido com **JavaFX**.
+Project of a  **Digital Clock** developed wiht **JavaFX**.
 
-O programa exibe a hora atual em tempo real no formato `HH:mm:ss`, atualizando a cada segundo.
+The program displays the current time in real time in the format HH:mm:ss, updating every second.
 
 
-# ✨ Funcionalidades
+# ✨ Features
 
-Exibição da hora atual em tempo real
-Atualização automática a cada 1 segundo 
-Formato de hora: horas:minutos:segundos
+- Display of the current time in real time
+- Automatic update every 1 second
+- Time format: hours:minutes:seconds
 
-# 🛠️ Tecnologias utilizadas
-Java
-JavaFX
+# 🛠️ Technologies Used
+- Java
+- JavaFX
 
-# 🎯 Objetivo do projeto
+# 🎯 Project objective
 
-Projeto desenvolvido para fins de estudo, uma oportunidade de colocar em prática meus conhecimentos e demonstrar minha evolução na área de tecnologia.
+Project developed for study purposes, an opportunity to put my knowledge into practice and demonstrate my evolution in the technology area.
 
-# 🚀 Como executar
+# 🚀 How to Run the Project
 https://github.com/CarlaPacces/Projeto-Relogio-Digital
